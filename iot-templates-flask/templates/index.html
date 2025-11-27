@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Code Templates</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Prism.js CSS untuk syntax highlighting -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-okaidia.min.css" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <h1>Kumpulan Template Kode IoT</h1>
+        <nav>
+            <ul>
+                <li><a href="#esp32">ESP32</a></li>
+                <li><a href="#arduino">Arduino</a></li>
+                <li><a href="/add">Tambah Template</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="esp32">
+            <h2>Template Kode ESP32</h2>
+            <div class="template-list" id="esp32-templates">
+                <!-- Template ESP32 akan dimuat di sini oleh JavaScript -->
+            </div>
+        </section>
+
+        <section id="arduino">
+            <h2>Template Kode Arduino</h2>
+            <div class="template-list" id="arduino-templates">
+                <!-- Template Arduino akan dimuat di sini oleh JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 IoT Code Templates</p>
+    </footer>
+
+    <!-- Prism.js JS untuk syntax highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

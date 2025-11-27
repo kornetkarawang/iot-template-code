@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Template Baru - IoT Code Templates</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Tambah Template Baru</h1>
+        <nav>
+            <ul>
+                <li><a href="/">Beranda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="add-template-form-section">
+            <h2>Form Tambah Template</h2>
+            <form id="addTemplateForm">
+                <label for="platform">Platform:</label>
+                <select id="platform" name="platform" required>
+                    <option value="esp32">ESP32</option>
+                    <option value="arduino">Arduino</option>
+                </select><br><br>
+
+                <label for="title">Judul Template:</label>
+                <input type="text" id="title" name="title" required><br><br>
+
+                <label for="code">Kode:</label>
+                <textarea id="code" name="code" rows="10" required></textarea><br><br>
+
+                <button type="submit">Tambah Template</button>
+            </form>
+            <p id="message" style="margin-top: 15px;"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 IoT Code Templates</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
